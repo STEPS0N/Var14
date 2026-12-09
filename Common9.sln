@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37314.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common9", "Common9\Common9.csproj", "{A5D36B82-03B5-4A9D-8E33-A32BF416A8C4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terminal", "Terminal\Terminal.csproj", "{1328C1AD-17AE-4128-B020-6D5B70B71066}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{A5D36B82-03B5-4A9D-8E33-A32BF416A8C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A5D36B82-03B5-4A9D-8E33-A32BF416A8C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A5D36B82-03B5-4A9D-8E33-A32BF416A8C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1328C1AD-17AE-4128-B020-6D5B70B71066}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1328C1AD-17AE-4128-B020-6D5B70B71066}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1328C1AD-17AE-4128-B020-6D5B70B71066}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1328C1AD-17AE-4128-B020-6D5B70B71066}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
